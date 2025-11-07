@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "373325402405",
+    "project_id": "silver-star-bill-management",
+    "storage_bucket": "silver-star-bill-management.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:373325402405:android:50f91023d1a170922ccacc",
+        "android_client_info": {
+          "package_name": "com.example.ss_bill_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAh00538ehCrO8O-l7G6AU5wXsM6VQP7_c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
